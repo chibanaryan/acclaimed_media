@@ -127,7 +127,7 @@ fake-useragent==2.2.0
     # via
     #   -c requirements.txt
     #   howlongtobeatpy
-filelock==4.2.4
+filelock==4.3.0
     # via
     #   cachecontrol
     #   python-discovery
