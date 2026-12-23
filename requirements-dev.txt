@@ -302,7 +302,7 @@ soupsieve==4.1
     # via
     #   -c requirements.txt
     #   beautifulsoup4
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via
     #   -c requirements.txt
     #   django
